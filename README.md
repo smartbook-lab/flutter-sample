@@ -15,7 +15,7 @@ npm install
 
 Requires Node.js 22+ (24 recommended), npm, a Smartbook developer account with separate console 2FA, and two sandbox apps: one for auth and one for SmarteePay. Flutter with Dart 3.10+, Python 3, and the iOS/Android tools reported by flutter doctor. The repository contains Dart source; the commands below generate the native platform shells.
 
-The SDK source repositories are [sdk-auth](https://github.com/mjaytech/sdk-auth/tree/develop) and [sdk-smarteepay](https://github.com/mjaytech/sdk-smarteepay/tree/develop). Both SDKs are published as version 0.1.1; npm install fetches them directly. The setup guide also documents optional local source testing. No internal Smartbook server checkout is needed.
+The SDK source repositories are [sdk-auth](https://github.com/smartbook-lab/sdk-auth/tree/develop) and [sdk-smarteepay](https://github.com/smartbook-lab/sdk-smarteepay/tree/develop). Both SDKs are published as version 0.1.1; npm install fetches them directly. The setup guide also documents optional local source testing. No internal Smartbook server checkout is needed.
 
 ## Run after configuration
 
