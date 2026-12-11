@@ -1,5 +1,7 @@
 # Flutter setup
 
+Start with [clone-to-run setup](SETUP.md) for installation, app registration and .env values.
+
 Dart mobile UI with platform secure storage and an npm SDK backend.
 
 ```sh
